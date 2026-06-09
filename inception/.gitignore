@@ -1,0 +1,4 @@
+secrets/*.txt
+*.log
+.env.local
+
